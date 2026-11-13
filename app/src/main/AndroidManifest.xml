@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_quiz_logo"
+        android:label="QuizZone"
+        android:roundIcon="@drawable/ic_quiz_logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LearnQuiz"
+        android:usesCleartextTraffic="true">
+
+        <activity android:name=".ChooseActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".LoginActivity" android:exported="false" />
+        <activity android:name=".MainActivity" />
+        <activity android:name=".AdminActivity" />
+        <activity android:name=".StudentsActivity" />
+        <activity android:name=".UsersActivity" />
+        <activity android:name=".CoursesActivity" />
+        <activity android:name=".MaterialsActivity" />
+        <activity android:name=".SlidesActivity" />
+        <activity android:name=".VideoActivity" />
+        <activity android:name=".QuizListActivity" />
+        <activity android:name=".QuizCreateActivity" />
+        <activity android:name=".QuizTakeActivity" />
+        <activity android:name=".ResultsActivity" />
+        <activity android:name=".DashboardActivity" />
+        <activity android:name=".CertificateActivity" />
+        <activity android:name=".ForumActivity" />
+    </application>
+</manifest>
